@@ -209,7 +209,7 @@ function SwagWall({
 export default function App() {
   return (
     <Authenticator loginMechanisms={['email']}>
-      {({ user, signOut }) => user ? <SwagWall user={user} signOut={signOut} /> : null}
+      {({ user, signOut }) => user ? <SwagWall user={user} signOut={signOut} /> : <></>}
     </Authenticator>
   );
 }
